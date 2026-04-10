@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>LittlePay.ng — Own Anything Today. Pay in Bits. 0% Interest.</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════
+     TOPBAR
+════════════════════════════════════════ -->
+<div class="topbar">
+  <div class="topbar-item"><span class="ti">🎁</span> New customers get ₦10,000 off their first order</div>
+  <div class="topbar-item"><span class="ti">🚚</span> Free delivery nationwide on all orders</div>
+  <div class="topbar-item"><span class="ti">✅</span> Guaranteed 0% Interest — always</div>
+  <button class="topbar-close" aria-label="Dismiss">✕</button>
+</div>
+
+<!-- ════════════════════════════════════════
+     NAV
+════════════════════════════════════════ -->
+<nav>
+  <a href="#" class="nav-logo">
+    <span class="nav-logo-dot"></span>
+    LittlePay<span style="color:var(--orange)">.</span>ng
+  </a>
+
+  <div class="nav-center">
+    <a href="#shop" class="nav-link">Shop</a>
+    <a href="#how" class="nav-link">How It Works</a>
+    <a href="#plans" class="nav-link">Plans</a>
+    <a href="#faq" class="nav-link">FAQ</a>
+    <a href="#" class="nav-link">Track Order</a>
+  </div>
+
+  <div class="nav-right">
+    <button class="nav-search-btn">🔍 Search products</button>
+    <button class="btn-signin">Log In</button>
+    <button class="cart-trigger" aria-label="Open cart">
+      🛒 Cart
+      <span class="cart-count">0</span>
+    </button>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════════
+     HERO
+════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-pill">
+      <span class="hp-dot"></span>
+      Nigeria's #1 Buy Now, Pay Later Platform
+    </div>
+
+    <h1 class="hero-title">
+      Own Anything Today.<br/>
+      Pay <span class="accent">Small Small</span>.<br/>
+      Zero Interest.
+    </h1>
+
+    <p class="hero-sub">
+      Pick any phone, laptop, TV, appliance or car at the normal market price
+      — then pay in comfortable monthly instalments. No hidden fees, no interest, ever.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#shop" class="btn-primary">🛍️ Shop Now</a>
+      <a href="#how" class="btn-secondary">See How It Works →</a>
+    </div>
+
+    <div class="hero-trust">
+      <div class="trust-chip"><span class="tc-icon">✅</span> No hidden charges</div>
+      <div class="trust-chip"><span class="tc-icon">⚡</span> 2-min approval</div>
+      <div class="trust-chip"><span class="tc-icon">🔒</span> BVN verification</div>
+      <div class="trust-chip"><span class="tc-icon">📦</span> Same market price</div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-card-stack">
+      <!-- Floating badges -->
+      <div class="hero-float">
+        <span class="hf-icon">🏆</span>
+        <div>
+          <div class="hf-label">Happy customers</div>
+          <div class="hf-val">80,000+</div>
+        </div>
+      </div>
+
+      <!-- Main product preview card -->
+      <div class="hero-product-card">
+        <div class="hpc-img">📱</div>
+        <div>
+          <div class="hpc-name">iPhone 15 Pro Max 256GB</div>
+          <div class="hpc-price">₦1,250,000</div>
+          <div class="hpc-monthly">₦104,167<small>/mo</small></div>
+          <span class="hpc-tag">12 months · 0% Interest</span>
+        </div>
+      </div>
+
+      <div class="hero-float">
+        <span class="hf-icon">⚡</span>
+        <div>
+          <div class="hf-label">Approval time</div>
+          <div class="hf-val">Under 2 mins</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Ticker -->
+  <div class="hero-ticker" style="grid-column:1/-1">
+    <div class="ticker-inner">
+      <span class="ticker-item"><span class="ticker-sep">✦</span> Pay Little Little</span>
+      <span class="ticker-item"><span class="ticker-sep">✦</span> 0% Interest Guaranteed</span>
+      <span class="ticker-item"><span class="ticker-sep">✦</span> Same Market Price</span>
+      <span class="ticker-item"><span class="ticker-sep">✦</span> No Guarantor Needed</span>
+      <span class="ticker-item"><span class="ticker-sep">✦</span> Instant Approval</span>
+      <span class="ticker-item"><span class="ticker-sep">✦</span> Free Nationwide Delivery</span>
+      <span class="ticker-item"><span class="ticker-sep">✦</span> Phones • Laptops • TVs • Cars • Appliances</span>
+      <span class="ticker-item"><span class="ticker-sep">✦</span> 3 to 12 Month Plans</span>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     CATEGORY STRIP
+════════════════════════════════════════ -->
+<div class="cat-strip">
+  <div class="cat-strip-label">Browse by Category</div>
+  <div class="cats">
+    <button class="cat-pill active" data-cat="all"><span class="cat-pill-icon">🏪</span> All Products</button>
+    <button class="cat-pill" data-cat="phones"><span class="cat-pill-icon">📱</span> Phones & Tablets</button>
+    <button class="cat-pill" data-cat="laptops"><span class="cat-pill-icon">💻</span> Laptops & PCs</button>
+    <button class="cat-pill" data-cat="tv"><span class="cat-pill-icon">📺</span> TVs & Audio</button>
+    <button class="cat-pill" data-cat="appliances"><span class="cat-pill-icon">🏠</span> Home Appliances</button>
+    <button class="cat-pill" data-cat="cars"><span class="cat-pill-icon">🚗</span> Cars & Vehicles</button>
+    <button class="cat-pill" data-cat="furniture"><span class="cat-pill-icon">🛋️</span> Furniture</button>
+    <button class="cat-pill" data-cat="solar"><span class="cat-pill-icon">☀️</span> Solar & Power</button>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════
+     SHOP / PRODUCTS
+════════════════════════════════════════ -->
+<section class="shop-section" id="shop">
+  <div class="shop-controls">
+    <div>
+      <div class="sec-eyebrow">Our Catalogue</div>
+      <h2 class="sec-title" style="font-size:1.8rem">Featured Products</h2>
+    </div>
+    <div style="display:flex;gap:1rem;align-items:center;flex-wrap:wrap">
+      <div class="filter-row">
+        <button class="filter-btn active" data-cat="all">All</button>
+        <button class="filter-btn" data-cat="phones">📱 Phones</button>
+        <button class="filter-btn" data-cat="laptops">💻 Laptops</button>
+        <button class="filter-btn" data-cat="tv">📺 TVs</button>
+        <button class="filter-btn" data-cat="appliances">🏠 Appliances</button>
+        <button class="filter-btn" data-cat="cars">🚗 Cars</button>
+      </div>
+      <select class="sort-select">
+        <option>Sort: Popular</option>
+        <option>Price: Low–High</option>
+        <option>Price: High–Low</option>
+        <option>Newest</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="products-grid">
+
+    <!-- 1 -->
+    <div class="product-card reveal" data-cat="phones" data-id="p1" data-price="1250000">
+      <div class="prod-img" style="background:linear-gradient(135deg,#1a1a2e,#16213e)">
+        📱
+        <span class="prod-badge badge-hot">🔥 Hot</span>
+        <button class="prod-wish">🤍</button>
+      </div>
+      <div class="prod-body">
+        <div class="prod-brand">Apple</div>
+        <div class="prod-name">iPhone 15 Pro Max — 256GB, Space Black</div>
+        <div class="prod-pricing">
+          <div class="prod-full">₦1,250,000</div>
+          <div class="prod-monthly">₦104,167 <small>/ month</small></div>
+          <div class="prod-plan">12 months · 0% interest · 10% deposit</div>
+        </div>
+        <div class="prod-footer">
+          <button class="prod-add">🛒 Add to Plan</button>
+          <button class="prod-quick" title="Quick view">👁</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="product-card reveal" data-cat="laptops" data-id="p2" data-price="1600000">
+      <div class="prod-img" style="background:linear-gradient(135deg,#0f2027,#203a43)">
+        💻
+        <span class="prod-badge badge-new">✨ New</span>
+        <button class="prod-wish">🤍</button>
+      </div>
+      <div class="prod-body">
+        <div class="prod-brand">Apple</div>
+        <div class="prod-name">MacBook Air M3 — 8GB RAM, 512GB SSD</div>
+        <div class="prod-pricing">
+          <div class="prod-full">₦1,600,000</div>
+          <div class="prod-monthly">₦133,333 <small>/ month</small></div>
+          <div class="prod-plan">12 months · 0% interest · 10% deposit</div>
+        </div>
+        <div class="prod-footer">
+          <button class="prod-add">🛒 Add to Plan</button>
+          <button class="prod-quick" title="Quick view">👁</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="product-card reveal" data-cat="phones" data-id="p3" data-price="980000">
+      <div class="prod-img" style="background:linear-gradient(135deg,#1a1a1a,#2d2d2d)">
+        📲
+        <span class="prod-badge badge-deal">💰 Deal</span>
+        <button class="prod-wish">🤍</button>
+      </div>
+      <div class="prod-body">
+        <div class="prod-brand">Samsung</div>
+        <div class="prod-name">Galaxy S24 Ultra — 512GB, Titanium Gray</div>
+        <div class="prod-pricing">
+          <div class="prod-full">₦980,000</div>
+          <div class="prod-monthly">₦81,667 <small>/ month</small></div>
+          <div class="prod-plan">12 months · 0% interest · 10% deposit</div>
+        </div>
+        <div class="prod-footer">
+          <button class="prod-add">🛒 Add to Plan</button>
+          <button class="prod-quick" title="Quick view">👁</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="product-card reveal" data-cat="tv" data-id="p4" data-price="750000">
+      <div class="prod-img" style="background:linear-gradient(135deg,#0a0a0a,#1a1a2e)">
+        📺
+        <span class="prod-badge badge-hot">🔥 Hot</span>
+        <button class="prod-wish">🤍</button>
+      </div>
+      <div class="prod-body">
+        <div class="prod-brand">LG</div>
+        <div class="prod-name">OLED 65" C3 Smart TV — 4K 120Hz, webOS</div>
+        <div class="prod-pricing">
+          <div class="prod-full">₦750,000</div>
+          <div class="prod-monthly">₦62,500 <small>/ month</small></div>
+          <div class="prod-plan">12 months · 0% interest · 5% deposit</div>
+        </div>
+        <div class="prod-footer">
+          <button class="prod-add">🛒 Add to Plan</button>
+          <button class="prod-quick" title="Quick view">👁</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="product-card reveal" data-cat="appliances" data-id="p5" data-price="450000">
+      <div class="prod-img" style="background:linear-gradient(135deg,#002a3a,#004a6a)">
+        🧊
+        <button class="prod-wish">🤍</button>
+      </div>
+      <div class="prod-body">
+        <div class="prod-brand">Hisense</div>
+        <div class="prod-name">516L Double Door Refrigerator — Inverter</div>
+        <div class="prod-pricing">
+          <div class="prod-full">₦450,000</div>
+          <div class="prod-monthly">₦37,500 <small>/ month</small></div>
+          <div class="prod-plan">12 months · 0% interest · 5% deposit</div>
+        </div>
+        <div class="prod-footer">
+          <button class="prod-add">🛒 Add to Plan</button>
+          <button class="prod-quick" title="Quick view">👁</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6 -->
+    <div class="product-card reveal" data-cat="appliances" data-id="p6" data-price="320000">
+      <div class="prod-img" style="background:linear-gradient(135deg,#001a10,#003320)">
+        🌬️
+        <span class="prod-badge badge-deal">💰 Deal</span>
+        <button class="prod-wish">🤍</button>
+      </div>
+      <div class="prod-body">
+        <div class="prod-brand">Midea</div>
+        <div class="prod-name">1.5HP Split AC — Inverter, with Installation</div>
+        <div class="prod-pricing">
+          <div class="prod-full">₦320,000</div>
+          <div class="prod-monthly">₦26,667 <small>/ month</small></div>
+          <div class="prod-plan">12 months · 0% interest · 5% deposit</div>
+        </div>
+        <div class="prod-footer">
+          <button class="prod-add">🛒 Add to Plan</button>
+          <button class="prod-quick" title="Quick view">👁</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7 -->
+    <div class="product-card reveal" data-cat="laptops" data-id="p7" data-price="1200000">
+      <div class="prod-img" style="background:linear-gradient(135deg,#0f0c29,#302b63)">
+        🖥️
+        <span class="prod-badge badge-new">✨ New</span>
+        <button class="prod-wish">🤍</button>
+      </div>
+      <div class="prod-body">
+        <div class="prod-brand">Dell</div>
+        <div class="prod-name">XPS 15 (2024) — i7, 32GB RAM, RTX 4060</div>
+        <div class="prod-pricing">
+          <div class="prod-full">₦1,200,000</div>
+          <div class="prod-monthly">₦100,000 <small>/ month</small></div>
+          <div class="prod-plan">12 months · 0% interest · 10% deposit</div>
+        </div>
+        <div class="prod-footer">
+          <button class="prod-add">🛒 Add to Plan</button>
+          <button class="prod-quick" title="Quick view">👁</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 8 -->
+    <div class="product-card reveal" data-cat="cars" data-id="p8" data-price="18000000">
+      <div class="prod-img" style="background:linear-gradient(135deg,#1a0a00,#3d1a00)">
+        🚗
+        <span class="prod-badge badge-new">✨ New</span>
+        <button class="prod-wish">🤍</button>
+      </div>
+      <div class="prod-body">
+        <div class="prod-brand">Toyota</div>
+        <div class="prod-name">Corolla 2020 — 1.8L Automatic, Silver</div>
+        <div class="prod-pricing">
+          <div class="prod-full">₦18,000,000</div>
+          <div class="prod-monthly">₦1,500,000 <small>/ month</small></div>
+          <div class="prod-plan">12 months · 0% interest · 20% deposit</div>
+        </div>
+        <div class="prod-footer">
+          <button class="prod-add">🛒 Add to Plan</button>
+          <button class="prod-quick" title="Quick view">👁</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 9 -->
+    <div class="product-card reveal" data-cat="solar" data-id="p9" data-price="850000">
+      <div class="prod-img" style="background:linear-gradient(135deg,#1a1200,#3d2e00)">
+        ☀️
+        <span class="prod-badge badge-hot">🔥 Hot</span>
+        <button class="prod-wish">🤍</button>
+      </div>
+      <div class="prod-body">
+        <div class="prod-brand">Luminous</div>
+        <div class="prod-name">5KVA Solar System — Panels + Inverter + Battery</div>
+        <div class="prod-pricing">
+          <div class="prod-full">₦850,000</div>
+          <div class="prod-monthly">₦70,833 <small>/ month</small></div>
+          <div class="prod-plan">12 months · 0% interest · 10% deposit</div>
+        </div>
+        <div class="prod-footer">
+          <button class="prod-add">🛒 Add to Plan</button>
+          <button class="prod-quick" title="Quick view">👁</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 10 -->
+    <div class="product-card reveal" data-cat="furniture" data-id="p10" data-price="380000">
+      <div class="prod-img" style="background:linear-gradient(135deg,#1a0d00,#3d1f00)">
+        🛋️
+        <button class="prod-wish">🤍</button>
+      </div>
+      <div class="prod-body">
+        <div class="prod-brand">HomeStyle</div>
+        <div class="prod-name">L-Shaped Sectional Sofa — 7 Seater, Leather</div>
+        <div class="prod-pricing">
+          <div class="prod-full">₦380,000</div>
+          <div class="prod-monthly">₦31,667 <small>/ month</small></div>
+          <div class="prod-plan">12 months · 0% interest · 5% deposit</div>
+        </div>
+        <div class="prod-footer">
+          <button class="prod-add">🛒 Add to Plan</button>
+          <button class="prod-quick" title="Quick view">👁</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 11 -->
+    <div class="product-card reveal" data-cat="phones" data-id="p11" data-price="420000">
+      <div class="prod-img" style="background:linear-gradient(135deg,#001a0a,#003320)">
+        📟
+        <span class="prod-badge badge-deal">💰 Deal</span>
+        <button class="prod-wish">🤍</button>
+      </div>
+      <div class="prod-body">
+        <div class="prod-brand">Tecno</div>
+        <div class="prod-name">Phantom V2 — 12GB RAM, 512GB, 5G</div>
+        <div class="prod-pricing">
+          <div class="prod-full">₦420,000</div>
+          <div class="prod-monthly">₦35,000 <small>/ month</small></div>
+          <div class="prod-plan">12 months · 0% interest · 5% deposit</div>
+        </div>
+        <div class="prod-footer">
+          <button class="prod-add">🛒 Add to Plan</button>
+          <button class="prod-quick" title="Quick view">👁</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 12 -->
+    <div class="product-card reveal" data-cat="appliances" data-id="p12" data-price="210000">
+      <div class="prod-img" style="background:linear-gradient(135deg,#0a001a,#1a003d)">
+        🍳
+        <button class="prod-wish">🤍</button>
+      </div>
+      <div class="prod-body">
+        <div class="prod-brand">Thermocool</div>
+        <div class="prod-name">6-Burner Gas Cooker with Oven — Stainless</div>
+        <div class="prod-pricing">
+          <div class="prod-full">₦210,000</div>
+          <div class="prod-monthly">₦17,500 <small>/ month</small></div>
+          <div class="prod-plan">12 months · 0% interest · 5% deposit</div>
+        </div>
+        <div class="prod-footer">
+          <button class="prod-add">🛒 Add to Plan</button>
+          <button class="prod-quick" title="Quick view">👁</button>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /products-grid -->
+
+  <div style="text-align:center;margin-top:2.5rem">
+    <a href="#" class="btn-primary" style="display:inline-flex">View All 2,400+ Products →</a>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     HOW IT WORKS + CALCULATOR
+════════════════════════════════════════ -->
+<section class="how" id="how">
+  <div class="how-inner">
+
+    <div>
+      <div class="sec-eyebrow">Simple Process</div>
+      <h2 class="sec-title reveal">From Browsing to Your<br/>Doorstep in 4 Steps</h2>
+      <p class="sec-sub reveal">No paperwork. No branch visits. Everything handled on your phone in minutes.</p>
+
+      <div class="how-steps" style="margin-top:2rem">
+        <div class="how-step reveal">
+          <div class="step-num-wrap">
+            <div class="step-num">1</div>
+            <div class="step-line"></div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">Browse & Pick Your Product</div>
+            <div class="step-desc">Choose from 2,400+ products — phones, laptops, TVs, ACs, fridges, cars, furniture, solar panels and more.</div>
+          </div>
+        </div>
+        <div class="how-step reveal">
+          <div class="step-num-wrap">
+            <div class="step-num">2</div>
+            <div class="step-line"></div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">Choose Your Repayment Plan</div>
+            <div class="step-desc">Pick 3, 6, 9, or 12 months. The total is the same market price — split into easy instalments. Zero interest added.</div>
+          </div>
+        </div>
+        <div class="how-step reveal">
+          <div class="step-num-wrap">
+            <div class="step-num">3</div>
+            <div class="step-line"></div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">Quick Verification & Approval</div>
+            <div class="step-desc">Verify with just your BVN and a valid ID. No guarantor, no collateral. Approval in under 2 minutes.</div>
+          </div>
+        </div>
+        <div class="how-step reveal">
+          <div class="step-num-wrap">
+            <div class="step-num">4</div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">Receive & Start Enjoying</div>
+            <div class="step-desc">We deliver to your door — Lagos same-day, nationwide within 3–5 days. Then pay monthly from the app.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Live Calculator -->
+    <div class="how-visual reveal">
+      <div class="how-calc-title">🧮 Instalment Calculator</div>
+      <div class="how-calc-sub">See exactly what you'll pay each month — no surprises, no interest.</div>
+
+      <div class="calc-label">Product Price</div>
+      <div class="calc-amount" id="calcDisplay">₦350,000</div>
+      <div class="calc-note">Drag the slider to set your product price</div>
+
+      <input type="range" class="slider" id="calcSlider"
+        min="20000" max="5000000" step="10000" value="350000"/>
+      <div class="slider-labels">
+        <span>₦20k</span><span>₦1M</span><span>₦2.5M</span><span>₦5M</span>
+      </div>
+
+      <div class="calc-label">Repayment Duration</div>
+      <div class="dur-grid">
+        <button class="dur" data-m="3">3 Mo</button>
+        <button class="dur active" data-m="6">6 Mo</button>
+        <button class="dur" data-m="9">9 Mo</button>
+        <button class="dur" data-m="12">12 Mo</button>
+      </div>
+
+      <div class="calc-result-box">
+        <div>
+          <div class="crb-label">Monthly Payment</div>
+          <div class="crb-amount" id="calcMonthly">₦58,333</div>
+          <span class="zero-tag">0% Interest</span>
+        </div>
+        <div class="crb-right">
+          <div class="crb-label">Total You Pay</div>
+          <div class="crb-amount" id="calcTotal">₦350,000</div>
+        </div>
+      </div>
+
+      <div style="margin-top:1.25rem;text-align:center">
+        <a href="#shop" class="btn-primary" style="display:inline-flex;width:100%;justify-content:center">
+          🛍️ Shop Now & Pay This Way
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     BENEFITS BAR
+════════════════════════════════════════ -->
+<div class="benefits">
+  <div class="benefit-item reveal">
+    <div class="benefit-icon">🏷️</div>
+    <div class="benefit-title">Same Market Price</div>
+    <div class="benefit-desc">You pay exactly what the product costs in any store — not a naira more.</div>
+  </div>
+  <div class="benefit-item reveal">
+    <div class="benefit-icon">🔒</div>
+    <div class="benefit-title">100% Secure</div>
+    <div class="benefit-desc">BVN-verified, SSL encrypted, CBN-registered. Your data and money are safe.</div>
+  </div>
+  <div class="benefit-item reveal">
+    <div class="benefit-icon">🚀</div>
+    <div class="benefit-title">Instant Approval</div>
+    <div class="benefit-desc">Get approved in under 2 minutes. No salary slips, no guarantor, no drama.</div>
+  </div>
+  <div class="benefit-item reveal">
+    <div class="benefit-icon">🎯</div>
+    <div class="benefit-title">Flexible Plans</div>
+    <div class="benefit-desc">Choose 3, 6, 9 or 12 months. Change your mind? We've got options.</div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════
+     PLANS
+════════════════════════════════════════ -->
+<section class="plans" id="plans">
+  <div class="plans-header">
+    <div class="sec-eyebrow">Repayment Plans</div>
+    <h2 class="sec-title reveal">Choose What Fits Your Budget</h2>
+    <p class="sec-sub reveal">All plans charge zero interest. You only ever pay the market price of the product.</p>
+  </div>
+
+  <div class="plans-grid">
+    <div class="plan-card reveal">
+      <div class="plan-icon">⚡</div>
+      <div class="plan-name">Swift</div>
+      <div class="plan-duration">Pay in 3 months</div>
+      <div class="plan-deposit">20%</div>
+      <div class="plan-deposit-note">initial deposit required</div>
+      <ul class="plan-features">
+        <li><span class="pf-check">✓</span> Fastest path to full ownership</li>
+        <li><span class="pf-check">✓</span> 0% interest</li>
+        <li><span class="pf-check">✓</span> Instant approval</li>
+        <li><span class="pf-check">✓</span> Free delivery nationwide</li>
+      </ul>
+      <button class="plan-cta">Choose Swift</button>
+    </div>
+
+    <div class="plan-card featured reveal">
+      <span class="plan-pop-tag">⭐ Most Popular</span>
+      <div class="plan-icon">🏆</div>
+      <div class="plan-name">Balanced</div>
+      <div class="plan-duration">Pay in 6 months</div>
+      <div class="plan-deposit">10%</div>
+      <div class="plan-deposit-note">initial deposit required</div>
+      <ul class="plan-features">
+        <li><span class="pf-check">✓</span> Best value for most buyers</li>
+        <li><span class="pf-check">✓</span> 0% interest guaranteed</li>
+        <li><span class="pf-check">✓</span> Priority approval queue</li>
+        <li><span class="pf-check">✓</span> Free delivery + installation</li>
+        <li><span class="pf-check">✓</span> 14-day return window</li>
+      </ul>
+      <button class="plan-cta">Choose Balanced</button>
+    </div>
+
+    <div class="plan-card reveal">
+      <div class="plan-icon">🕊️</div>
+      <div class="plan-name">Easy</div>
+      <div class="plan-duration">Pay in 12 months</div>
+      <div class="plan-deposit">5%</div>
+      <div class="plan-deposit-note">initial deposit required</div>
+      <ul class="plan-features">
+        <li><span class="pf-check">✓</span> Lowest monthly payments</li>
+        <li><span class="pf-check">✓</span> 0% interest</li>
+        <li><span class="pf-check">✓</span> Flexible repayment dates</li>
+        <li><span class="pf-check">✓</span> Free delivery nationwide</li>
+      </ul>
+      <button class="plan-cta">Choose Easy</button>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     STATS
+════════════════════════════════════════ -->
+<div class="stats">
+  <div class="reveal">
+    <div class="stat-num">80K+</div>
+    <div class="stat-lbl">Happy Customers</div>
+  </div>
+  <div class="reveal">
+    <div class="stat-num">₦25B+</div>
+    <div class="stat-lbl">Products Financed</div>
+  </div>
+  <div class="reveal">
+    <div class="stat-num">2,400+</div>
+    <div class="stat-lbl">Products Available</div>
+  </div>
+  <div class="reveal">
+    <div class="stat-num">0%</div>
+    <div class="stat-lbl">Interest — Always</div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════
+     TESTIMONIALS
+════════════════════════════════════════ -->
+<section class="testimonials">
+  <div class="testi-header">
+    <div class="sec-eyebrow">Customer Stories</div>
+    <h2 class="sec-title reveal">Real People. Real Ownership.</h2>
+    <p class="sec-sub reveal">Over 80,000 Nigerians have used LittlePay to own the things they love.</p>
+  </div>
+
+  <div class="testi-grid">
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"I got my iPhone 15 Pro Max with just ₦125k deposit. Everyone thought I got a windfall — I just used LittlePay! No wahala, no interest."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">👨🏿</div>
+        <div>
+          <div class="testi-name">Chukwuemeka Obi</div>
+          <div class="testi-meta">Software Engineer · Lagos Island</div>
+          <div class="testi-product">Bought: iPhone 15 Pro Max</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"My fridge arrived in 2 days and I've been paying ₦37,500 monthly with zero stress. I even told my whole office about this app!"</p>
+      <div class="testi-author">
+        <div class="testi-avatar">👩🏾</div>
+        <div>
+          <div class="testi-name">Ngozi Adeleke</div>
+          <div class="testi-meta">Teacher · Abuja</div>
+          <div class="testi-product">Bought: Hisense 516L Fridge</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testi-card reveal">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"My car came through the Easy Plan. ₦1.5M monthly is manageable for me. Approval took 5 minutes. Delivery was 4 days. Pure class."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">👨🏾</div>
+        <div>
+          <div class="testi-name">Oluwafemi Balogun</div>
+          <div class="testi-meta">Entrepreneur · Port Harcourt</div>
+          <div class="testi-product">Bought: Toyota Corolla 2020</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     APP SECTION
+════════════════════════════════════════ -->
+<section class="app-section">
+  <div class="reveal">
+    <div class="app-eyebrow">Get the App</div>
+    <h2 class="app-title">Shop & Pay from<br/>Your Pocket, Anytime.</h2>
+    <p class="app-desc">Track orders, manage repayments, browse new products, get reminders before due dates — all in one beautiful app. Free on Android and iOS.</p>
+    <div class="app-btns">
+      <a href="#" class="app-btn">
+        <span class="app-btn-icon">🤖</span>
+        <div>
+          <div class="ab-sub">Download on</div>
+          <div class="ab-name">Google Play</div>
+        </div>
+      </a>
+      <a href="#" class="app-btn">
+        <span class="app-btn-icon">🍎</span>
+        <div>
+          <div class="ab-sub">Download on the</div>
+          <div class="ab-name">App Store</div>
+        </div>
+      </a>
+    </div>
+  </div>
+  <div class="app-phones">
+    <div class="phone phone-anim">📱</div>
+    <div class="phone tall phone-anim">🛒</div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     FAQ
+════════════════════════════════════════ -->
+<section class="faq" id="faq">
+  <div class="faq-inner">
+    <div class="faq-header">
+      <div class="sec-eyebrow">Common Questions</div>
+      <h2 class="sec-title reveal">Everything You Need to Know</h2>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q">Is it really 0% interest? How do you make money?<span class="faq-arrow">▾</span></button>
+      <div class="faq-a">Yes — completely 0% interest. You pay the exact same market price you'd pay anywhere else. We earn revenue through partnerships with manufacturers and retailers who pay us a referral fee. Your price never goes up.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">What documents do I need to apply?<span class="faq-arrow">▾</span></button>
+      <div class="faq-a">Just your BVN (Bank Verification Number) and any valid Nigerian ID — NIN, Driver's License, or International Passport. No payslips, no guarantor, no collateral required.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">How long does approval take?<span class="faq-arrow">▾</span></button>
+      <div class="faq-a">Most approvals happen in under 2 minutes. Our system verifies your BVN and ID digitally. In rare cases, it may take up to 30 minutes if additional review is needed.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">When will I receive my product?<span class="faq-arrow">▾</span></button>
+      <div class="faq-a">Lagos orders are typically delivered the same day or next business day. Nationwide delivery takes 3–5 working days. We send tracking updates via SMS and the app at every stage.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">What happens if I miss a payment?<span class="faq-arrow">▾</span></button>
+      <div class="faq-a">We send reminders 3 days before your due date. If you miss, there's a 5-day grace period with no penalties. We'll always try to work something out with you first — our goal is for you to keep the product, not for us to repossess it.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">Can I pay off my balance early?<span class="faq-arrow">▾</span></button>
+      <div class="faq-a">Absolutely. You can clear your remaining balance at any time with zero early repayment penalties. The product is fully yours the moment the balance is paid off.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">Are the products original and authentic?<span class="faq-arrow">▾</span></button>
+      <div class="faq-a">Yes. All products are sourced directly from authorised dealers and come with full manufacturer warranties. We do not deal in refurbished, grade B, or counterfeit goods.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     CTA BANNER
+════════════════════════════════════════ -->
+<div class="cta-banner">
+  <div>
+    <div class="cta-eyebrow">Ready to Own Something?</div>
+    <div class="cta-title">Your Next Big Purchase<br/>Is One Step Away.</div>
+    <div class="cta-sub">Sign up free in 2 minutes. No commitment, no pressure.</div>
+  </div>
+  <div class="cta-actions">
+    <a href="#" class="btn-white">Create Free Account →</a>
+    <a href="#shop" class="btn-outline-white">Browse Products</a>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════ -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <span class="footer-logo-dot"></span>
+        LittlePay.ng
+      </div>
+      <p>Making ownership accessible for every Nigerian — at the same price you'd pay in any store. Pay little little, with zero interest, always.</p>
+      <div class="footer-trust-logos">
+        <span class="trust-logo">CBN Registered</span>
+        <span class="trust-logo">SSL Secured</span>
+        <span class="trust-logo">BVN Verified</span>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="#">Phones & Tablets</a></li>
+        <li><a href="#">Laptops & PCs</a></li>
+        <li><a href="#">TVs & Audio</a></li>
+        <li><a href="#">Home Appliances</a></li>
+        <li><a href="#">Cars & Vehicles</a></li>
+        <li><a href="#">Furniture</a></li>
+        <li><a href="#">Solar & Power</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="#">Help Centre</a></li>
+        <li><a href="#">Track My Order</a></li>
+        <li><a href="#">Returns Policy</a></li>
+        <li><a href="#">Delivery Info</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Pick-Up Centres</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About LittlePay</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Partner with Us</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 LittlePay.ng · RC: 1234567 · All products at normal market prices · 0% Interest guaranteed</p>
+    <div class="footer-socials">
+      <a href="#" aria-label="X / Twitter">𝕏</a>
+      <a href="#" aria-label="Instagram">📸</a>
+      <a href="#" aria-label="Facebook">📘</a>
+      <a href="#" aria-label="WhatsApp">💬</a>
+      <a href="#" aria-label="TikTok">🎵</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ════════════════════════════════════════
+     CART DRAWER
+════════════════════════════════════════ -->
+<div class="drawer-overlay"></div>
+<aside class="cart-drawer" aria-label="Shopping cart">
+  <div class="drawer-head">
+    <div class="drawer-title">🛒 Your Plan Cart</div>
+    <button class="drawer-close" aria-label="Close cart">✕</button>
+  </div>
+
+  <div class="drawer-body">
+    <!-- rendered by JS -->
+  </div>
+
+  <div class="drawer-foot">
+    <div class="zero-interest-note">
+      ✅ You'll pay exactly the market price — zero interest added.
+    </div>
+    <div class="drawer-summary">
+      <!-- rendered by JS -->
+    </div>
+    <button class="btn-checkout">Proceed to Checkout →</button>
+  </div>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
